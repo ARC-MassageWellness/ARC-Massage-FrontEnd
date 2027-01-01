@@ -1,5 +1,5 @@
 import './Banner.css';
-import Newlocation from './newLocation/newLocation'
+import ClosingDownNotice from './giftCard/giftCard'
 
 /* Year Month Day TIME(T) Hour Minute Seconds*/
 let setStartDate = new Date('2023-05-01T00:00:01');
@@ -14,7 +14,7 @@ export default function Banner(props) {
     <>
       {now > startDate && now < endDate ? (
         <>
-          <Newlocation />
+          <ClosingDownNotice />
         </>
       ) : (
         ''
