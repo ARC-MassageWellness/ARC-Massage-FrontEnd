@@ -17,6 +17,10 @@
   margin: auto;
 }
 
+.packageBanner {
+  text-align: center;
+}
+
 .closedBanner {
   display: none;
 }
