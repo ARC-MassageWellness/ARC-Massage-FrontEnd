@@ -31,31 +31,31 @@ export const policy = [
 export const hours = [
   {
     day: "Monday",
-    hours: "9:00am - 4:00pm",
+    hours: "9:30am - 4:00pm",
   },
   {
     day: "Tuesday",
-    hours: "9:00am - 9:30pm",
+    hours: "9:30am - 4:00pm",
   },
   {
     day: "Wednesday",
-    hours: "9:30am - 3:15pm",
+    hours: "9:30am - 12:30pm",
   },
   {
     day: "Thursday",
-    hours: "11:00am - 9:45pm",
+    hours: "5:00pm - 9:00pm",
   },
   {
     day: 'Friday',
-    hours: '11:00am - 5:00pm'
+    hours: '11:00am - 4:00pm'
   },
   {
     day: "Saturday",
-    hours: "9:00am - 3:30pm",
+    hours: "9:00am - 1:00pm",
   },
   {
     day: "Sunday",
-    hours: "11:00am - 5:00pm",
+    hours: "Closed",
   },
 ];
 
